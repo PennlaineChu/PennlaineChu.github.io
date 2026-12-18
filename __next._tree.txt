@@ -4,4 +4,4 @@
 :HL["/icons/linkedin.svg","image"]
 :HL["/icons/github.svg","image"]
 :HL["/icons/medium.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"EcUzFjEl0Ml1NXqyGOF_S"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"eoBeJBkhqAvqlypDJGm7q"}

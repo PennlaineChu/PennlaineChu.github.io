@@ -1,7 +1,7 @@
 :HL["/_next/static/media/a74fb1607b845cb0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/c66dbbc548e60e23.css","style"]
+:HL["/_next/static/css/760e8946e50cfa64.css","style"]
 :HL["/icons/instagram.svg","image"]
 :HL["/icons/linkedin.svg","image"]
 :HL["/icons/github.svg","image"]
 :HL["/icons/medium.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"3UtD3zNLSgtnfrhIFBwDB"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"l_RHhgo_GtlzJFhVFBr5v"}
